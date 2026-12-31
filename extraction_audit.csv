@@ -1,5 +1,0 @@
-dataset,file,status,records_read,records_exported,target_subjects,matched_subjects,target_qc_cells,study_ids,id_column,covered_subjects_all_files,missing_subjects_all_files
-LB,C:\Users\JMende95\Downloads\lb.csv,OK,38001,9990,29,29,49,SHP647301,USUBJID,29,0
-MI,C:\Users\JMende95\Downloads\mi.csv,OK,2639,39,1,1,6,SHP647301,USUBJID,1,0
-QSMS,C:\Users\JMende95\Downloads\qsms.csv,OK,6704,82,1,1,4,SHP647301,USUBJID,1,0
-QSPG,C:\Users\JMende95\Downloads\qspg.csv,OK,411,5,1,1,1,SHP647301,USUBJID,1,0
